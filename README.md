@@ -1,4 +1,4 @@
-# Legal Case Analyst Agent:
+# Legal Case Analyst Agent
 
 A Python-based AI agent that answers natural language questions about a personal injury case by retrieving and synthesising information from multiple case documents using BM25 retrieval and a tool-calling LLM agent.
 
