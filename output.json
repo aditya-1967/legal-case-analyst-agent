@@ -1,0 +1,50 @@
+{
+    "claimant_name": "Jane Anne Doe",
+    "incident_date": "17 March 2024",
+    "incident_summary": "Mrs Jane Anne Doe was involved in a motor vehicle accident on the A56 while driving a Ford Ka. The collision occurred when she was struck from behind by another vehicle at a red light, resulting in her sustaining injuries that necessitated an ambulance transport to Manchester Royal Infirmary.",
+    "timeline": [
+        {
+            "date": "17 March 2024",
+            "event": "Transport to Hospital - First Days Post-Accident",
+            "details": "Witnessed the accident at Jane's house and observed her complaining of pain and reluctance to move. She was transported by ambulance to Manchester Royal Infirmary due to her symptoms including neck, back, and head pain.",
+            "source_document": "doc_006_police_accident_report",
+            "symptoms": null
+        },
+        {
+            "date": "26 days post-injury (15 April 2024)",
+            "event": "Orthopaedic Report",
+            "details": "Jane reported constant aching neck pain, morning stiffness, and intermittent lower back pain with radiating symptoms.",
+            "source_document": "doc_003_orthopaedic_report",
+            "symptoms": null
+        },
+        {
+            "date": "March 17, 2024 (2 days post-accident)",
+            "event": "Witness Statement",
+            "details": "Noticed Jane to be visibly in pain — moving stiffly, holding her neck, and wincing when she turned her head.",
+            "source_document": "doc_005_witness_statement",
+            "symptoms": null
+        },
+        {
+            "date": "18 March 2024 (about 2-3 weeks post-accident)",
+            "event": "Witness Statement",
+            "details": "Noticed Jane's lack of driving and overall reduced functioning due to pain and headaches.",
+            "source_document": "doc_005_witness_statement",
+            "symptoms": null
+        },
+        {
+            "date": "18 April 2024 (about 1 month post-accident)",
+            "event": "Employer Correspondence",
+            "details": "Jane reported persistent anxiety around driving, difficulty concentrating, and avoidance of activities due to pain.",
+            "source_document": "doc_007_employer_correspondence",
+            "symptoms": null
+        }
+    ],
+    "prognosis": "The orthopaedic report suggests that Jane's symptoms may have a longer-term impact on her daily functioning and ability to work. The prognosis notes ongoing pain, stiffness, and functional limitations with the potential for chronic conditions if current trends continue.",
+    "documents_used": [
+        "doc_003_orthopaedic_report",
+        "doc_005_witness_statement",
+        "doc_006_police_accident_report",
+        "doc_007_employer_correspondence"
+    ],
+    "notes": null
+}

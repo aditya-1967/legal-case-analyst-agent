@@ -1,0 +1,12 @@
+# Core agent framework
+pydantic-ai>=0.0.54
+
+# Pydantic (pinned range to match pydantic-ai expectations)
+pydantic>=2.7,<3.0
+
+# LLM provider SDKs — install only what you need
+openai>=1.30.0           # Required for openai: and ollama: model prefixes
+anthropic>=0.28.0        # Required for anthropic: model prefix
+
+# Progress bars
+tqdm>=4.66.0
